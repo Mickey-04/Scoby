@@ -1,0 +1,48 @@
+# Secrets and local configuration
+.env
+.env.*
+config/config.json
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Local data and recordings
+recordings/
+audio/
+*.wav
+*.mp3
+*.m4a
+*.flac
+logs/
+*.log
+
+# Models and caches
+models/
+*.onnx
+*.bin
+*.pt
+*.pth
+.cache/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
